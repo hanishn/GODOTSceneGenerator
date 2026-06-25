@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://bad_3d_rendering_contract_missing_data"]
+
+[sub_resource type="Environment" id="Environment_unused"]
+background_mode = 1
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="MeshWithoutMesh" type="MeshInstance3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]

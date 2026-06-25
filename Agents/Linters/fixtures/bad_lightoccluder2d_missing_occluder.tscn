@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bad_lightoccluder_missing"]
+
+[ext_resource type="Script" path="res://scripts/missing.gd" id="1_script"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="ShadowCaster" type="LightOccluder2D" parent="."]
+position = Vector2(128, 128)

@@ -1,0 +1,24 @@
+{
+  "spec": "physics_body_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\physics_body_2d\\captures\\physics_body_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\physics_body_2d\\physics_body_2d.png",
+  "sha256": "EF27432EFAC10F4745EC0120CA04F0E91228FA04CCD1FF150C64F10BFAB7871D",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 57552,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 198,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

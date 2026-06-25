@@ -1,0 +1,24 @@
+{
+  "spec": "external_texture_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\external_texture_2d\\captures\\external_texture_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\external_texture_2d\\external_texture_2d.png",
+  "sha256": "96D8CCAB4A90654E18D2A85547380A531E38FC849C2F39167A1EEBB218A7FD24",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 27230,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 286,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://bad_duplicate_sub_resource"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dup"]
+radius = 12.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dup"]
+radius = 24.0
+
+[node name="Root" type="Node2D"]
+
+[node name="Area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area"]
+shape = SubResource("CircleShape2D_dup")

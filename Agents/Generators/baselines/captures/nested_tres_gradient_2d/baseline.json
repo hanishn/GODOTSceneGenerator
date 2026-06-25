@@ -1,0 +1,24 @@
+{
+  "spec": "nested_tres_gradient_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\nested_tres_gradient_2d\\captures\\nested_tres_gradient_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\nested_tres_gradient_2d\\nested_tres_gradient_2d.png",
+  "sha256": "05EA1363F439EB46FB2267310D908D6AA8EEA5D086E6B0E033B0E8A23DDECFDE",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 73840,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 497,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "spec": "material_variants_3d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\material_variants_3d\\captures\\material_variants_3d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\material_variants_3d\\material_variants_3d.png",
+  "sha256": "77F3C368E9DDA064DBD10F7079493EF3DE76037C45B7CDE11225C6C2A31948B3",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 5290,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 21,
+      "luminance_range": 202,
+      "nonblank": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "spec": "cast_query_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\cast_query_2d\\captures\\cast_query_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\cast_query_2d\\cast_query_2d.png",
+  "sha256": "17FA1C25CFD3BAA7BCD40D1D0050763E7C5826134E0BFB2103363C5A403B34B6",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 37739,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 124,
+      "luminance_range": 249,
+      "nonblank": true
+    }
+  }
+}

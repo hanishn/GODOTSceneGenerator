@@ -1,0 +1,24 @@
+{
+  "spec": "external_material_3d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\external_material_3d\\captures\\external_material_3d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\external_material_3d\\external_material_3d.png",
+  "sha256": "8114227BB05FCD9EAAE2F22B77D3BFAEADA8C96D8B7D7BCF62557FAF884971EE",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 23969,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 366,
+      "luminance_range": 222,
+      "nonblank": true
+    }
+  }
+}

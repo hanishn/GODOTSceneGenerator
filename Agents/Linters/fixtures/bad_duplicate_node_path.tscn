@@ -1,0 +1,7 @@
+[gd_scene load_steps=1 format=3 uid="uid://bad_duplicate_node_path"]
+
+[node name="Root" type="Node2D"]
+
+[node name="Child" type="Node2D" parent="."]
+
+[node name="Child" type="Node2D" parent="."]

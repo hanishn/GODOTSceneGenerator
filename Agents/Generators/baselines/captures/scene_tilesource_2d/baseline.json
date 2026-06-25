@@ -1,0 +1,24 @@
+{
+  "spec": "scene_tilesource_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\scene_tilesource_2d\\captures\\scene_tilesource_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\scene_tilesource_2d\\scene_tilesource_2d.png",
+  "sha256": "0D361C3C9CB5C740B65F25AD377023C8E8E4354E7BC7BBD35991B612525285E6",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 47974,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 154,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

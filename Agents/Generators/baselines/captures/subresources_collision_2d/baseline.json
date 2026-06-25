@@ -1,0 +1,24 @@
+{
+  "spec": "subresources_collision_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\subresources_collision_2d\\captures\\subresources_collision_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\subresources_collision_2d\\subresources_collision_2d.png",
+  "sha256": "519EB45C7F06E3E2DCE7BAF2FC964E815AE214161BE8AC374D1FFBCBAFF78E9F",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 44845,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 137,
+      "luminance_range": 249,
+      "nonblank": true
+    }
+  }
+}

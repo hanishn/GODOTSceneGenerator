@@ -1,0 +1,24 @@
+{
+  "spec": "nested_packed_scene_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\nested_packed_scene_2d\\captures\\nested_packed_scene_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\nested_packed_scene_2d\\nested_packed_scene_2d.png",
+  "sha256": "5DE0E284B73BFDC37ECAF46EB2FDBD7D103F453E84887D591146CEB588839057",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 53323,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 162,
+      "luminance_range": 249,
+      "nonblank": true
+    }
+  }
+}

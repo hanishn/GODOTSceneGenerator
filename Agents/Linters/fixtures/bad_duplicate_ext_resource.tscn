@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3 uid="uid://bad_duplicate_ext_resource"]
+
+[ext_resource type="Script" path="res://scripts/a.gd" id="1_dup"]
+[ext_resource type="Script" path="res://scripts/b.gd" id="1_dup"]
+
+[node name="Root" type="Node2D"]
+script = ExtResource("1_dup")

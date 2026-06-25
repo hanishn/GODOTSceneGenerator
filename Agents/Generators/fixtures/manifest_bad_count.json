@@ -1,0 +1,18 @@
+{
+  "generated_root": "G:\\Projects\\GODOT\\GeneratedScenesSprint7",
+  "project_count": 99,
+  "projects": [
+    {
+      "name": "basic_draw_2d",
+      "path": "G:\\Projects\\GODOT\\GeneratedScenesSprint7\\basic_draw_2d",
+      "description": "Node2D root with script-driven drawing and viewport capture.",
+      "complexity": 1,
+      "object_families": ["Node2D"],
+      "resource_families": ["Script"],
+      "runtime_assertions": ["PNG capture"],
+      "main_scene": "G:\\Projects\\GODOT\\GeneratedScenesSprint7\\basic_draw_2d\\scenes\\main.tscn",
+      "main_script": "G:\\Projects\\GODOT\\GeneratedScenesSprint7\\basic_draw_2d\\scripts\\main.gd",
+      "expected_capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint7\\basic_draw_2d\\captures\\basic_draw_2d.png"
+    }
+  ]
+}

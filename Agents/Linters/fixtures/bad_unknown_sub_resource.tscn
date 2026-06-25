@@ -1,0 +1,8 @@
+[gd_scene load_steps=1 format=3 uid="uid://bad_unknown_sub_resource"]
+
+[node name="Root" type="Node2D"]
+
+[node name="Area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area"]
+shape = SubResource("MissingShape")

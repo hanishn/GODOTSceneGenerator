@@ -1,0 +1,24 @@
+{
+  "spec": "tilemap_layer_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\tilemap_layer_2d\\captures\\tilemap_layer_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\tilemap_layer_2d\\tilemap_layer_2d.png",
+  "sha256": "5AEC4E22D33F4BD7B9FB968945F021FF97ED8FE5272AB9B950145AECE15784AF",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 16369,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 43,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

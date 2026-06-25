@@ -1,0 +1,600 @@
+{
+  "fixture_root": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions",
+  "good_root": "G:\\Projects\\GODOT\\GeneratedScenesSprint4CValidation",
+  "fixtures": [
+    {
+      "name": "blank_regions/animation_player_2d",
+      "spec": "animation_player_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\animation_player_2d\\captures\\animation_player_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/animation_player_3d",
+      "spec": "animation_player_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\animation_player_3d\\captures\\animation_player_3d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/animation_tracks_2d",
+      "spec": "animation_tracks_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\animation_tracks_2d\\captures\\animation_tracks_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/area_overlap_2d",
+      "spec": "area_overlap_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\area_overlap_2d\\captures\\area_overlap_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/audio_node_2d",
+      "spec": "audio_node_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\audio_node_2d\\captures\\audio_node_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/basic_draw_2d",
+      "spec": "basic_draw_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\basic_draw_2d\\captures\\basic_draw_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/cast_query_2d",
+      "spec": "cast_query_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\cast_query_2d\\captures\\cast_query_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/composition_fantasy_camp_3d",
+      "spec": "composition_fantasy_camp_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\composition_fantasy_camp_3d\\captures\\composition_fantasy_camp_3d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/external_material_3d",
+      "spec": "external_material_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\external_material_3d\\captures\\external_material_3d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/external_texture_2d",
+      "spec": "external_texture_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\external_texture_2d\\captures\\external_texture_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/grid_scene_2d",
+      "spec": "grid_scene_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\grid_scene_2d\\captures\\grid_scene_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/hierarchy_ui_2d",
+      "spec": "hierarchy_ui_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\hierarchy_ui_2d\\captures\\hierarchy_ui_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/input_action_2d",
+      "spec": "input_action_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\input_action_2d\\captures\\input_action_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/input_camera_follow_2d",
+      "spec": "input_camera_follow_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\input_camera_follow_2d\\captures\\input_camera_follow_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/instanced_props_2d",
+      "spec": "instanced_props_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\instanced_props_2d\\captures\\instanced_props_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/lighting_occlusion_2d",
+      "spec": "lighting_occlusion_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\lighting_occlusion_2d\\captures\\lighting_occlusion_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/material_variants_3d",
+      "spec": "material_variants_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\material_variants_3d\\captures\\material_variants_3d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/multi_scene_package_2d",
+      "spec": "multi_scene_package_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\multi_scene_package_2d\\captures\\multi_scene_package_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/navigation_region_2d",
+      "spec": "navigation_region_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\navigation_region_2d\\captures\\navigation_region_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/nested_packed_scene_2d",
+      "spec": "nested_packed_scene_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\nested_packed_scene_2d\\captures\\nested_packed_scene_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/nested_tres_gradient_2d",
+      "spec": "nested_tres_gradient_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\nested_tres_gradient_2d\\captures\\nested_tres_gradient_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/particles_effects_2d",
+      "spec": "particles_effects_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\particles_effects_2d\\captures\\particles_effects_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/path_follow_2d",
+      "spec": "path_follow_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\path_follow_2d\\captures\\path_follow_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/physics_body_2d",
+      "spec": "physics_body_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\physics_body_2d\\captures\\physics_body_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/physics_body_3d",
+      "spec": "physics_body_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\physics_body_3d\\captures\\physics_body_3d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/raster_texture_2d",
+      "spec": "raster_texture_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\raster_texture_2d\\captures\\raster_texture_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/scene_tilesource_2d",
+      "spec": "scene_tilesource_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\scene_tilesource_2d\\captures\\scene_tilesource_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/shader_material_2d",
+      "spec": "shader_material_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\shader_material_2d\\captures\\shader_material_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/simple_3d_diorama",
+      "spec": "simple_3d_diorama",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\simple_3d_diorama\\captures\\simple_3d_diorama.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/strategy_lighting_3d",
+      "spec": "strategy_lighting_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\strategy_lighting_3d\\captures\\strategy_lighting_3d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/subresources_collision_2d",
+      "spec": "subresources_collision_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\subresources_collision_2d\\captures\\subresources_collision_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/tilemap_layer_2d",
+      "spec": "tilemap_layer_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\tilemap_layer_2d\\captures\\tilemap_layer_2d.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "blank_regions/ui_controls_menu",
+      "spec": "ui_controls_menu",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\blank_regions\\ui_controls_menu\\captures\\ui_controls_menu.png",
+      "expected_failure": true,
+      "expected_issue_substrings": [
+        "unique RGB samples",
+        "luminance range",
+        "non-background ratio"
+      ]
+    },
+    {
+      "name": "copied_good/animation_player_2d",
+      "spec": "animation_player_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\animation_player_2d\\captures\\animation_player_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/animation_player_3d",
+      "spec": "animation_player_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\animation_player_3d\\captures\\animation_player_3d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/animation_tracks_2d",
+      "spec": "animation_tracks_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\animation_tracks_2d\\captures\\animation_tracks_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/area_overlap_2d",
+      "spec": "area_overlap_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\area_overlap_2d\\captures\\area_overlap_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/audio_node_2d",
+      "spec": "audio_node_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\audio_node_2d\\captures\\audio_node_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/basic_draw_2d",
+      "spec": "basic_draw_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\basic_draw_2d\\captures\\basic_draw_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/cast_query_2d",
+      "spec": "cast_query_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\cast_query_2d\\captures\\cast_query_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/composition_fantasy_camp_3d",
+      "spec": "composition_fantasy_camp_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\composition_fantasy_camp_3d\\captures\\composition_fantasy_camp_3d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/external_material_3d",
+      "spec": "external_material_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\external_material_3d\\captures\\external_material_3d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/external_texture_2d",
+      "spec": "external_texture_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\external_texture_2d\\captures\\external_texture_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/grid_scene_2d",
+      "spec": "grid_scene_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\grid_scene_2d\\captures\\grid_scene_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/hierarchy_ui_2d",
+      "spec": "hierarchy_ui_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\hierarchy_ui_2d\\captures\\hierarchy_ui_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/input_action_2d",
+      "spec": "input_action_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\input_action_2d\\captures\\input_action_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/input_camera_follow_2d",
+      "spec": "input_camera_follow_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\input_camera_follow_2d\\captures\\input_camera_follow_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/instanced_props_2d",
+      "spec": "instanced_props_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\instanced_props_2d\\captures\\instanced_props_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/lighting_occlusion_2d",
+      "spec": "lighting_occlusion_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\lighting_occlusion_2d\\captures\\lighting_occlusion_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/material_variants_3d",
+      "spec": "material_variants_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\material_variants_3d\\captures\\material_variants_3d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/multi_scene_package_2d",
+      "spec": "multi_scene_package_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\multi_scene_package_2d\\captures\\multi_scene_package_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/navigation_region_2d",
+      "spec": "navigation_region_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\navigation_region_2d\\captures\\navigation_region_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/nested_packed_scene_2d",
+      "spec": "nested_packed_scene_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\nested_packed_scene_2d\\captures\\nested_packed_scene_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/nested_tres_gradient_2d",
+      "spec": "nested_tres_gradient_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\nested_tres_gradient_2d\\captures\\nested_tres_gradient_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/particles_effects_2d",
+      "spec": "particles_effects_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\particles_effects_2d\\captures\\particles_effects_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/path_follow_2d",
+      "spec": "path_follow_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\path_follow_2d\\captures\\path_follow_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/physics_body_2d",
+      "spec": "physics_body_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\physics_body_2d\\captures\\physics_body_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/physics_body_3d",
+      "spec": "physics_body_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\physics_body_3d\\captures\\physics_body_3d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/raster_texture_2d",
+      "spec": "raster_texture_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\raster_texture_2d\\captures\\raster_texture_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/scene_tilesource_2d",
+      "spec": "scene_tilesource_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\scene_tilesource_2d\\captures\\scene_tilesource_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/shader_material_2d",
+      "spec": "shader_material_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\shader_material_2d\\captures\\shader_material_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/simple_3d_diorama",
+      "spec": "simple_3d_diorama",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\simple_3d_diorama\\captures\\simple_3d_diorama.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/strategy_lighting_3d",
+      "spec": "strategy_lighting_3d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\strategy_lighting_3d\\captures\\strategy_lighting_3d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/subresources_collision_2d",
+      "spec": "subresources_collision_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\subresources_collision_2d\\captures\\subresources_collision_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/tilemap_layer_2d",
+      "spec": "tilemap_layer_2d",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\tilemap_layer_2d\\captures\\tilemap_layer_2d.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    },
+    {
+      "name": "copied_good/ui_controls_menu",
+      "spec": "ui_controls_menu",
+      "capture": "G:\\Projects\\GODOT\\Agents\\Generators\\fixtures\\visual_regions\\copied_good\\ui_controls_menu\\captures\\ui_controls_menu.png",
+      "expected_failure": false,
+      "expected_issue_substrings": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "spec": "input_action_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\input_action_2d\\captures\\input_action_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\input_action_2d\\input_action_2d.png",
+  "sha256": "A9F0FF6B4FE0CA70423F0AD887BD9C89E586B5D9EC999C7D981419D6A2BB4436",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 25786,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 55,
+      "luminance_range": 249,
+      "nonblank": true
+    }
+  }
+}

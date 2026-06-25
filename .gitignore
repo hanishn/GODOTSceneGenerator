@@ -1,0 +1,31 @@
+# Local Godot engine binaries and downloaded references.
+/Engine/
+/Downloads/
+/Docs/
+
+# Generated Godot projects and historical sprint outputs.
+/GeneratedScenes*/
+/GeneratedCompositionScenes*/
+
+# Bulk validation evidence and generated captures.
+/Agents/GenerationEvidence/
+/Agents/Composition/Evidence/Sprint*/
+/Agents/Composition/Evidence/Fixtures*/
+/Agents/Composition/Evidence/ValidationRun/
+
+# Python local artifacts.
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment/editor artifacts.
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+*.log

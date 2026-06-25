@@ -1,0 +1,24 @@
+{
+  "spec": "raster_texture_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\raster_texture_2d\\captures\\raster_texture_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\raster_texture_2d\\raster_texture_2d.png",
+  "sha256": "C16FFC07CC65CBD34E180E09FCFF53405A835AF31CB96786166243222D0EB884",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 24507,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 413,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

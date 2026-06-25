@@ -1,0 +1,24 @@
+{
+  "spec": "composition_fantasy_camp_3d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\composition_fantasy_camp_3d\\captures\\composition_fantasy_camp_3d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\composition_fantasy_camp_3d\\composition_fantasy_camp_3d.png",
+  "sha256": "3F642127B094E10C90C2F45DD777811AEA580062192959516C437F7255ECD736",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 190928,
+    "width": 1152,
+    "height": 648,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 1561,
+      "luminance_range": 228,
+      "nonblank": true
+    }
+  }
+}

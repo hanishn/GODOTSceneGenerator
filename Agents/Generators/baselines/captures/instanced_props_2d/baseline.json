@@ -1,0 +1,24 @@
+{
+  "spec": "instanced_props_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\instanced_props_2d\\captures\\instanced_props_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\instanced_props_2d\\instanced_props_2d.png",
+  "sha256": "566958E134788E419E81AF8F04360E49A9F5797F29824E47716578994D670DF9",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 63946,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 202,
+      "luminance_range": 250,
+      "nonblank": true
+    }
+  }
+}

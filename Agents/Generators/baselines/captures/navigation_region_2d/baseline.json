@@ -1,0 +1,24 @@
+{
+  "spec": "navigation_region_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\navigation_region_2d\\captures\\navigation_region_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\navigation_region_2d\\navigation_region_2d.png",
+  "sha256": "29D15945E6DF314B0AA086EDA33A0F1E58A09B87B984960F8F9EA6CD23143346",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 59533,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 147,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

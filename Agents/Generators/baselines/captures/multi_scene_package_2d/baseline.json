@@ -1,0 +1,24 @@
+{
+  "spec": "multi_scene_package_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\multi_scene_package_2d\\captures\\multi_scene_package_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\multi_scene_package_2d\\multi_scene_package_2d.png",
+  "sha256": "B523B83AD7C00AEA1E6B040003C6CB744CA8CE87DE47F16D8B62BC1FB66E8C65",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 64784,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 180,
+      "luminance_range": 250,
+      "nonblank": true
+    }
+  }
+}

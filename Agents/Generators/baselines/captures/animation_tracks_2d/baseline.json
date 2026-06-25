@@ -1,0 +1,24 @@
+{
+  "spec": "animation_tracks_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\animation_tracks_2d\\captures\\animation_tracks_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\animation_tracks_2d\\animation_tracks_2d.png",
+  "sha256": "77BC74CA8EAC300CD0793FCAD24EEAF388FA5A8884E8C1D9569098E28C7CF727",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 50130,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 174,
+      "luminance_range": 249,
+      "nonblank": true
+    }
+  }
+}

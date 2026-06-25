@@ -1,0 +1,24 @@
+{
+  "spec": "ui_controls_menu",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\ui_controls_menu\\captures\\ui_controls_menu.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\ui_controls_menu\\ui_controls_menu.png",
+  "sha256": "3F62A735F894A734C42178829AC9B7B3B989038826F7C98625DFA239EBA8CF63",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 42027,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 104,
+      "luminance_range": 247,
+      "nonblank": true
+    }
+  }
+}

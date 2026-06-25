@@ -1,0 +1,24 @@
+{
+  "spec": "grid_scene_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\grid_scene_2d\\captures\\grid_scene_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\grid_scene_2d\\grid_scene_2d.png",
+  "sha256": "491F8CB3BAF7D0B4D1A146F9097DDC8EA43309A5E2AD94A415987572AB2A2F53",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 42145,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 130,
+      "luminance_range": 250,
+      "nonblank": true
+    }
+  }
+}

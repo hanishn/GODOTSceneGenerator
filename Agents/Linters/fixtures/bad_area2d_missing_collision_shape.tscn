@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bad_area_missing_shape"]
+
+[ext_resource type="Script" path="res://scripts/missing.gd" id="1_script"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="TriggerArea" type="Area2D" parent="."]
+monitoring = true
+monitorable = true

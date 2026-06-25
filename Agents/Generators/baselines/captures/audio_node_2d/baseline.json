@@ -1,0 +1,24 @@
+{
+  "spec": "audio_node_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\audio_node_2d\\captures\\audio_node_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\audio_node_2d\\audio_node_2d.png",
+  "sha256": "0538151A41ED3FE40FE8339BFFA1D4F20578FF9C3CBDCA2B0FF7ABBFF9A21DA3",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 50513,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 374,
+      "luminance_range": 249,
+      "nonblank": true
+    }
+  }
+}

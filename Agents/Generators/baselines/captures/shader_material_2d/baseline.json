@@ -1,0 +1,24 @@
+{
+  "spec": "shader_material_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\shader_material_2d\\captures\\shader_material_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\shader_material_2d\\shader_material_2d.png",
+  "sha256": "FB9166DEA8EDF06D7FAD06FCE93763457C11CFE96AEEFF18F94A2295F6B5FB74",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 27443,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 128,
+      "luminance_range": 248,
+      "nonblank": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "spec": "lighting_occlusion_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\lighting_occlusion_2d\\captures\\lighting_occlusion_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\lighting_occlusion_2d\\lighting_occlusion_2d.png",
+  "sha256": "CC864BBD79AB5BE67272F5C489DB26DC7886A40E9A2AFFF766051819CD854BB5",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 85382,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 552,
+      "luminance_range": 246,
+      "nonblank": true
+    }
+  }
+}

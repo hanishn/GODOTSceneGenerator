@@ -1,0 +1,4 @@
+# Runtime dependencies for the Python generator/validator scripts.
+#
+# The stable validation ladder currently uses only the Python standard library.
+# Godot itself is an external tool dependency; see README.md.

@@ -1,0 +1,24 @@
+{
+  "spec": "basic_draw_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\basic_draw_2d\\captures\\basic_draw_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\basic_draw_2d\\basic_draw_2d.png",
+  "sha256": "8142E7CBDBEF3E35A41DB2BAC07DA43D858740F11D29B8874118742374C4B891",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 56208,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 245,
+      "luminance_range": 250,
+      "nonblank": true
+    }
+  }
+}

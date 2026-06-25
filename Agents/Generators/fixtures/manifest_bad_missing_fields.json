@@ -1,0 +1,11 @@
+{
+  "generated_root": "G:\\Projects\\GODOT\\GeneratedScenesSprint7",
+  "project_count": 1,
+  "projects": [
+    {
+      "name": "bad_manifest_entry",
+      "path": "G:\\Projects\\GODOT\\GeneratedScenesSprint7\\basic_draw_2d",
+      "description": "Missing required manifest fields on purpose."
+    }
+  ]
+}

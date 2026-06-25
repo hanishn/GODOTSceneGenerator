@@ -1,0 +1,24 @@
+{
+  "spec": "animation_player_3d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\animation_player_3d\\captures\\animation_player_3d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\animation_player_3d\\animation_player_3d.png",
+  "sha256": "DCB9977FF543BA76C3ACAA929D3CF0850D014238DC5D5CB61D01BAA6BD00BE5B",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 64370,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 233,
+      "luminance_range": 255,
+      "nonblank": true
+    }
+  }
+}

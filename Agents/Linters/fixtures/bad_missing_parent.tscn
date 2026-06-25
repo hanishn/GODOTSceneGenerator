@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bad_missing_parent"]
+
+[ext_resource type="Script" path="res://scripts/missing.gd" id="1_missing"]
+
+[node name="Root" type="Node2D"]
+
+[node name="Child" type="Node2D" parent="MissingParent"]
+script = ExtResource("2_unknown")
+

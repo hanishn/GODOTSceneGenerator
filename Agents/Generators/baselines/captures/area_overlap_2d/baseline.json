@@ -1,0 +1,24 @@
+{
+  "spec": "area_overlap_2d",
+  "capture": "G:\\Projects\\GODOT\\GeneratedScenesSprint3MFull\\area_overlap_2d\\captures\\area_overlap_2d.png",
+  "baseline_png": "G:\\Projects\\GODOT\\Agents\\Generators\\baselines\\captures\\area_overlap_2d\\area_overlap_2d.png",
+  "sha256": "C52CB1DB58B82B71997B72A8EECB5D3F4F51E159FC71AA17A5DBAB18DEE700AF",
+  "png": {
+    "exists": true,
+    "valid_png": true,
+    "size_bytes": 44687,
+    "width": 960,
+    "height": 540,
+    "bit_depth": 8,
+    "color_type": 6,
+    "nontrivial_size": true,
+    "expected_dimensions": true,
+    "pixel_variation": {
+      "checked": true,
+      "sampled_pixels": 5184,
+      "unique_rgb_samples": 116,
+      "luminance_range": 250,
+      "nonblank": true
+    }
+  }
+}

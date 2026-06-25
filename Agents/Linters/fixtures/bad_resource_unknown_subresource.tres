@@ -1,0 +1,6 @@
+[gd_resource type="GradientTexture2D" format=3 uid="uid://bad_resource_unknown_subresource"]
+
+[resource]
+gradient = SubResource("Gradient_missing")
+width = 256
+height = 128
